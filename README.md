@@ -1,35 +1,49 @@
-<p align="center"><img src="assets/banner.svg" alt="PSYCHKARMA: After Hours Node 000" width="100%"></p>
+<p align="center"><a href="https://psychkarma.github.io/after-hours/underworld/"><img src="assets/underworld/overload/profile-banner.gif" alt="PSYCHKARMA / OVERLOAD 01 - Enter the city after midnight" width="100%"></a></p>
 
-# PSYCHKARMA // NODE 000
+<p align="center"><b>NODE 000 / PRIVATE MYTHOLOGY / PUBLIC SOURCE</b><br>Original fiction. Real code. No borrowed crowns.</p>
 
-**After hours. Open source. No borrowed crowns.**
+<p align="center"><a href="https://psychkarma.github.io/after-hours/underworld/"><b>ENTER THE UNDERWORLD</b></a> · <a href="https://psychkarma.github.io/after-hours/underworld/#map">DISTRICT MAP</a> · <a href="https://psychkarma.github.io/after-hours/underworld/#council">COUNCIL OF MASKS</a> · <a href="https://psychkarma.github.io/after-hours/underworld/#vault">PASSPORT</a></p>
 
-An independent pseudonymous workshop for experimental software, retro interfaces, defensive security and original fiction. Strange ideas, usable code and honest documentation.
+<p align="center"><a href="https://psychkarma.github.io/after-hours/underworld/#story"><img src="assets/underworld/overload/arcade.gif" alt="The Last Machine: interactive fiction" width="48%"></a> <a href="https://psychkarma.github.io/after-hours/underworld/#council"><img src="assets/underworld/overload/oracle.gif" alt="Council: seven masks and visual realities" width="48%"></a><br><a href="https://psychkarma.github.io/after-hours/underworld/#case"><img src="assets/underworld/overload/signal.gif" alt="The Missing Signal: detective case" width="48%"></a> <a href="https://psychkarma.github.io/after-hours/underworld/#museum"><img src="assets/underworld/overload/archive.gif" alt="Obsolete Archive: retro desktop" width="48%"></a><br><a href="https://psychkarma.github.io/after-hours/underworld/#radio"><img src="assets/underworld/overload/noir.gif" alt="Last Call Radio: original music and voice ident" width="48%"></a> <a href="https://psychkarma.github.io/after-hours/underworld/#foundry"><img src="assets/underworld/overload/foundry.gif" alt="Black Foundry: offline utilities" width="48%"></a></p>
 
-```text
-BOOT SEQUENCE: 000
-SIGNAL       ONLINE
-WORKBENCH    OPEN
-NEXT         BUILD SOMETHING WORTH KEEPING
-```
+## THE OPERATOR / NODE 000
 
-## The workbench
+> The world can keep its stage. I'll keep the workshop.
 
-| Division | Focus | Status |
-| --- | --- | --- |
-| AFTER HOURS | Interactive browser terminal and original fiction | Launch build |
-| OFFLINE TOOLBOX | Small offline utilities, no account required | Local build 0.1.0 |
-| BLACK TERMINAL | Defensive log analysis and synthetic lab data | Local build 0.1.0 |
-| OBSOLETE ARCHIVE | Retro-computing experiments and digital preservation | Roadmap |
-| NIGHT SHIFT STUDIO | Original visual fiction and interactive stories | Roadmap |
+A pseudonymous creator of strange browser experiences, local-first software, fictional mythology, experimental interfaces and defensive security tools. The Operator is a fictional character; the source code and creative works are real.
 
-Only shipped, tested work will be described as released. Planned divisions are not completed products.
+### OVERLOAD 01 / THE MIDNIGHT DISTRICT
 
-## Principles
+| Sector | Transmission |
+| --- | --- |
+| [The Entrance](https://psychkarma.github.io/after-hours/underworld/) | Animated gateway to the connected city |
+| [District map](https://psychkarma.github.io/after-hours/underworld/#map) | 18 sectors and exploration progress |
+| [Operator dossier](https://psychkarma.github.io/after-hours/underworld/#dossier) | Fictional mythology and manifesto |
+| [Council of masks](https://psychkarma.github.io/after-hours/underworld/#council) | Seven original personas and seven visual themes |
+| [The Last Machine](https://psychkarma.github.io/after-hours/underworld/#story) | Four endings and branching choices |
+| [The Missing Signal](https://psychkarma.github.io/after-hours/underworld/#case) | Evidence-driven detective case |
+| [SERPENT.EXE](https://psychkarma.github.io/after-hours/underworld/#puzzle) | Three fictional cipher locks |
+| [Midnight Arcade](https://psychkarma.github.io/after-hours/underworld/#arcade) | Memory and reaction games |
+| [Black Terminal](https://psychkarma.github.io/after-hours/underworld/#terminal) | Fictional command interpreter |
+| [Obsolete Archive](https://psychkarma.github.io/after-hours/underworld/#museum) | Playable retro desktop and exhibits |
+| [Last Call Radio](https://psychkarma.github.io/after-hours/underworld/#radio) | Four original instrumental tracks |
+| [Night Shift Studio](https://psychkarma.github.io/after-hours/underworld/#comic) | Original four-page comic, Issue 001 |
+| [Devil's Booth](https://psychkarma.github.io/after-hours/underworld/#booth) | Fictional conversations and optional speech |
+| [Chaos Engine](https://psychkarma.github.io/after-hours/underworld/#chaos) | Local randomized creative briefs |
+| [Black Foundry](https://psychkarma.github.io/after-hours/underworld/#foundry) | Offline browser utilities |
+| [The Darkroom](https://psychkarma.github.io/after-hours/underworld/#darkroom) | Local creative drafts and export |
+| [Passport](https://psychkarma.github.io/after-hours/underworld/#vault) | Twelve collectibles, endings and backups |
+| [The Sealed Door](https://psychkarma.github.io/after-hours/underworld/#sanctum) | Final room unlocked by collecting all sigils |
 
-- Make the useful thing. Document how it works.
-- Prefer reproducible experiments and privacy-conscious defaults.
-- Keep fiction separate from real qualifications and claims.
-- Credit the work of others. Test before calling something finished.
+### THE ORIGINAL WORKSHOP
 
-<sub>Independent pseudonymous creative work. The Operator and its fictional archive are original storytelling concepts.</sub>
+- [After Hours](https://github.com/PsychKarma/after-hours): source for the browser experiences.
+- [Underworld Volume 00](https://psychkarma.github.io/after-hours/underworld/volume00/): the previous release, preserved.
+- [Black Terminal](https://github.com/PsychKarma/black-terminal): offline defensive log triage prototype.
+- [Offline Toolbox](https://github.com/PsychKarma/offline-toolbox): small Python utility prototype.
+
+### WORKSHOP MANIFESTO
+
+Build the thing before building the mythology. Evidence beats theatrics. Make strange things useful. Keep the code readable, the experiments reproducible and the fictional world clearly fictional.
+
+<sub>Original art, music and writing. No trackers or backend in the Underworld app. No invented professional credentials, achievements or affiliations. The terminal is a simulation. External source links open GitHub.</sub>
