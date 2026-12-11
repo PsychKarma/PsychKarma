@@ -15,6 +15,14 @@
 [Comics](https://psychkarma.github.io/after-hours/underworld/edition02/#comic) |
 [Radio](https://psychkarma.github.io/after-hours/underworld/edition02/#radio)
 
+### OVERLOAD 03 / THE BLACK ARCHIVE
+
+<p align="center"><a href="https://psychkarma.github.io/after-hours/underworld/edition03/"><img src="assets/edition03/archive.svg" alt="The Black Archive - architectural engraving beneath a scarlet eclipse" width="96%"></a></p>
+
+[Enter the archive](https://psychkarma.github.io/after-hours/underworld/edition03/) | [Restricted records](https://psychkarma.github.io/after-hours/underworld/edition03/#records) | [The Missing Hour](https://psychkarma.github.io/after-hours/underworld/edition03/#case) | [Visitor passport](https://psychkarma.github.io/after-hours/underworld/edition03/#passport)
+
+Nine departments, six fictional exhibits, three endings and seven visitor receipts. Earlier editions remain preserved. [Browser verification](https://github.com/PsychKarma/after-hours/actions/runs/48833621825).
+
 ## THE OPERATOR / NODE 000
 
 > The world can keep its stage. I'll keep the workshop.
