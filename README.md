@@ -48,8 +48,10 @@ A pseudonymous creator of strange browser experiences, local-first software, fic
 
 - [After Hours](https://github.com/PsychKarma/after-hours): source for the browser experiences.
 - [Underworld Volume 00](https://psychkarma.github.io/after-hours/underworld/volume00/): the previous release, preserved.
-- [Black Terminal](https://github.com/PsychKarma/black-terminal): offline defensive log triage prototype.
-- [Offline Toolbox](https://github.com/PsychKarma/offline-toolbox): small Python utility prototype.
+- [Black Terminal](https://github.com/PsychKarma/black-terminal): offline defensive log triage, bounded JSONL parsing and optional source redaction (v0.2.0).
+- [Offline Toolbox](https://github.com/PsychKarma/offline-toolbox): offline checksums, verification, file inventory and text utilities (v0.2.0).
+
+[Verification ledger](https://github.com/PsychKarma/after-hours/blob/main/TESTING.md) · [Browser and gameplay CI](https://github.com/PsychKarma/after-hours/actions) · [Log triage tests](https://github.com/PsychKarma/black-terminal/actions) · [Toolbox tests](https://github.com/PsychKarma/offline-toolbox/actions)
 
 ### WORKSHOP MANIFESTO
 
