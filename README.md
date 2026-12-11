@@ -9,6 +9,8 @@
 
 ### DISTRICT 02 / THE MIDNIGHT DISTRICT
 
+<p align="center"><a href="https://psychkarma.github.io/after-hours/underworld/edition02/"><img src="assets/edition02/district.gif" alt="Midnight District 02 - enter the illustrated city" width="96%"></a></p>
+
 [Enter the second world](https://psychkarma.github.io/after-hours/underworld/edition02/) |
 [Comics](https://psychkarma.github.io/after-hours/underworld/edition02/#comic) |
 [Radio](https://psychkarma.github.io/after-hours/underworld/edition02/#radio)
